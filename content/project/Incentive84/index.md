@@ -1,5 +1,5 @@
 ---
-title: Revealed Delegation and Persuasion ( 2026 Nov version)
+title: Revealed Delegation and Persuasion ( 2026 Nov Version)
 authors:
 - Igor Kopylov
 - Erya Yang
