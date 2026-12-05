@@ -22,4 +22,5 @@ Some individuals (called doers) can be manipulated by other agents (called plann
 To accommodate such patterns, we introduce several functional forms for delegation costs that can be incurred by planners to manipulate doers’ preferences, consideration sets, or commitments. Such costs may also include monetary transfers between agents, which sharpens welfare analysis. While mathematically distinct, various forms for delegation costs are characterized in our main result by the same axiom for doers’ choices. This equivalence extends to incomplete datasets. We also provide a counterpart characterization result for planner’s preferences over menus.
 
 ---
+
 {{< icon name="download" pack="fas" >}} Download {{< staticref "uploads/incentive84.pdf" "newtab" >}}paper{{< /staticref >}}
